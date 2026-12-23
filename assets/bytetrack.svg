@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="84" height="20" viewBox="0 0 84 20" role="img" aria-label="ByteTrack">
+  <title>ByteTrack</title>
+  <!-- Icon: Original tracking symbol -->
+  <linearGradient id="bg" x2="0" y2="1">
+    <stop stop-color="#2e3e50"/>
+    <stop offset="1" stop-color="#152436"/>
+  </linearGradient>
+  <rect width="84" height="20" rx="3" fill="url(#bg)"/>
+  <image x="5" y="3" width="14" height="14" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAAACXBIWXMAABYlAAAWJQFJUiTwAAACjElEQVRYhe2YPWgUQRTHz4hCooXG1ioi2qTRQtJZidgaLdJpcXgzl0shHILFFSkEK+EqCxEsg0KwcZeDSJrEmxk/ONKIyCHezWyCkMtOJEKIT+ZiorfZ253Z2wuu2T88rth9b368vffmzWQyqQ66sKCXMSdlJOjjIMOcPsw5ZCTqOjmHjKgY4euQsmLqcC6sLJ5FnG5iQUHLOK2XAAZMIUsAA8pXdx3FpNh2AyBOx7Uh2wHIVrbJhkxBs002pHzN1qLjf0BF9aYJJBZkOhNRWJBpE1jFFgBKbuW+1E76WZRMeqVidIuv1tYG7Xi4z0JBLCloBKUZTV5GAQ7F0RECWbBTHetoT051zCR4vsnOqx0Hqf7I6ZOp+vsTUUFDWTCn97GgRP0aBW5UT2FOPnkadQNxei0ybESWrsoCO4I5mQuYCZ72kt3Y1J5ywrfBxk52X8PycQvc6za4RQtkvgJydB8gWaEze+RnXtAi4mTRD/jR2ud5C+Q3GyR4bNaC1nBfIHNNdmXvWLg9qJTaoxzJIk7Wd549WP0I1l7Av8x9uwAwGCvknQY5hwRZ9WTshXc+nVxmZ7Cg81MOg5dbrQDIXdhibJB+FY4EfXdXfDjm9/4NmDlcduvPwiElWODW+lfhnPDJr29OB/lZ4N7TBN3oV4VvIMEuhflZIPM6oDbIlb5UOHbYhI5vBeSoXkblTE+Q/gc/s6OIDXI25LNvvoL1Cz1tW4hXr3qK57kaQExALWgNqxbUDdKCtds6LIGDQGlp6SjitPL7RFjpVuFhWgAY3N6R3JoN7g/1n1Sf24bvF3VZtMa8qICmSif8uIXSU2jMQv9lRnFSrnTwP3tJxhNy7VhIykVuYq7GUx1E/QLJJDaY1YRzBQAAAABJRU5ErkJggg=="/>
+  <text x="51" y="14" fill="#fff" text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11">ByteTrack</text>
+</svg>

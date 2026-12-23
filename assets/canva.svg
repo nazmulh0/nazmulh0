@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="62" height="20" viewBox="0 0 62 20" role="img" aria-label="Canva">
+  <title>Canva</title>
+  <!-- Icon: https://github.com/simple-icons/simple-icons/blob/11.15.0/icons/canva.svg -->
+  <linearGradient id="bg" x2="0" y2="1">
+    <stop stop-color="#2e3e50"/>
+    <stop offset="1" stop-color="#152436"/>
+  </linearGradient>
+  <rect width="62" height="20" rx="3" fill="url(#bg)"/>
+  <image x="5" y="3" width="14" height="14" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAAACXBIWXMAABYlAAAWJQFJUiTwAAAEYElEQVRYhc2ZW2gcZRTHRwVvL6KCoKhYtCiI1rZUsWhrvSRzzmylisH6UksFEcQnH/ShEi0WKtYW8aFeHooiirdWCMbLm6jgBWobo9Bk5/zPbBMf2qaVVml6sSvnm9mma/bbzW52d/LBB8vMN9/+5ty/M0HQ4ghHRi5gYAUDG1hlJ6n8QZBDrDhBiuPuN+R3dw94KQLusWeCbo0oSRYz8DYr/mJFuZlJKocJeKuguqhjgLY5K75uFo790F8ycFvbAPtKpYsIeJ0gp9oFyZUJOUkqW5cDF84KslfkRgaG2g6o/5cudkfF4vyWIMNSvIQV+zsNyVPSnWDVpU1BssgdDBztGqRWYHE0iuPbZ6xughzsOqRmZgAcaGgGZtSk8mtekDwl2SFzYi+oeXfukJpJVmWLN052JARpqyYgp2rG2XYGc27blC+mp8XcoTB9Qk6HwMIpaaa5u8FD2Gd2YwUGQ4a7ZgKKN6eqoIYFhrxWAG6y/GxVUpgk15Pip66AQg71DQ+fb9Jc0QByfS9wHUHGzpLuYwQ81S2phiLLDXRDHcid/eXyuQx8d/b1KInvZuD5rqkfeDEgxeceyGOFOL42AlZX24xstzTXzexFKjsCsznPze2Zo/1SfR1KkH9b/2M55hIL8POMn4EMBz7JEEBmmw02mWSVQQY+IcWR7AUPs2Jv+gcOZk/2gkdI8aOZjNm3aaUCzpD3GXiDgBEPywFT/fFaN3tKpctCjR/x242MmSMS8BGrPBMBD7nrIo8SsCoSebwwPn5xlMiT7noia2yd3SPgWVaNrIwk1XsZeNfCUB3BTPpAT7jQBazzgYZJvJKBd7I3frUSi3tGR6+JkuRSC2W9qlcahFsfx7eSyocEvGcOavVuuG/kalJ5IZPsIAGb/KAe1Zs0QoA9NvN3UC6fw5CiqW6l6jyGfGp7pelYNlrVnq3509asGhu73KVpyPdOqoqvHigWr2BgwPZ0GvFEoEz1tZ0pVL3PYAkyXsMhNloQNjhW6XeVl8rLJqU0nMmESfLBJLmKVXYx8LBJ2lSeql7+Sc1r9AYLPQR8nFZv8oPfmXzhCfimr1w+L632XcqcJMW3pHGBVD6wzcMkvotVNociPaT6tB3UokSeyzYv9ibJzQysJUiclpD6RMXpKs5mTsvAKwZdcbza4clytz+UDJpa7W3vj+NLnKN4NDDrCQzZmd/D0R9YB6PRJlnIKec2RZa5oiR3EK0naZlwRcmMy7zcpmyrOobMUWmennYccb2gOQeKgekn0FJ8i/WC5pA0T0YiC2ofl1W25g6o6bS0XLcB4TJJ/qB76jYg3Im0WJxvuTVHyP12JqsLeQbWasWcmmRhKV4SzPW2YwG4synIKjNQ7O48qOyasbobdPi2dCR0wfaUzbNujVdJV2SB9YJctmhPxhmw2B10algvyM432Telpu2QVba19WtIo+EqfJFlrkJX2WHFtR1F3Mew9IPYQQJ+I5XPbI01Lc5UQS2M/wDfCofrS/9yHQAAAABJRU5ErkJggg=="/>
+  <text x="40" y="14" fill="#fff" text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11">Canva</text>
+</svg>
