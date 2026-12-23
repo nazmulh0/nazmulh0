@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="212" viewBox="0 0 960 212" role="img" aria-labelledby="title desc">
+  <title id="title">Nazmul Hossain</title>
+  <desc id="desc">Software development and machine learning. Two clusters of points separated by a curved decision boundary.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0.2">
+      <stop stop-color="#0c192d"/><stop offset=".53" stop-color="#112741"/><stop offset="1" stop-color="#14465b"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="#111f35" stop-opacity="0"/><stop offset="1" stop-color="#194c81"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#cfe7ff" opacity=".18"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="960" height="212" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="960" height="212" fill="url(#sky)"/>
+    <path d="M492 230C663 212 626 78 754 105S874 57 963 -14V240H492Z" fill="url(#fade)" opacity=".73"/>
+    <rect x="518" width="450" height="212" fill="url(#grid)"/>
+    <g fill="none" stroke="#a6e5f9">
+      <path d="M492 230C663 212 626 78 754 105S874 57 963 -14" stroke-width="50" opacity=".04"/>
+      <path d="M492 230C663 212 626 78 754 105S874 57 963 -14" stroke-width="1.5" stroke-dasharray="6 6" opacity=".69"/>
+    </g>
+    <g fill="#5be6c7">
+      <circle cx="611" cy="68" r="4.0" opacity="0.59"/>
+      <circle cx="669" cy="75" r="2.3" opacity="0.51"/>
+      <circle cx="669" cy="14" r="3.6" opacity="0.88"/>
+      <circle cx="662" cy="98" r="3.0" opacity="0.76"/>
+      <circle cx="634" cy="88" r="3.9" opacity="0.84"/>
+      <circle cx="678" cy="34" r="2.9" opacity="0.58"/>
+      <circle cx="732" cy="13" r="2.1" opacity="0.70"/>
+      <circle cx="634" cy="58" r="3.7" opacity="0.85"/>
+      <circle cx="592" cy="47" r="3.3" opacity="0.78"/>
+      <circle cx="655" cy="78" r="4.0" opacity="0.62"/>
+      <circle cx="637" cy="44" r="2.9" opacity="0.83"/>
+      <circle cx="695" cy="58" r="4.2" opacity="0.71"/>
+      <circle cx="624" cy="28" r="2.2" opacity="0.92"/>
+      <circle cx="747" cy="40" r="2.3" opacity="0.67"/>
+      <circle cx="705" cy="27" r="2.7" opacity="0.60"/>
+      <circle cx="631" cy="73" r="2.4" opacity="0.93"/>
+      <circle cx="726" cy="68" r="4.1" opacity="0.70"/>
+      <circle cx="601" cy="82" r="3.0" opacity="0.49"/>
+      <circle cx="705" cy="67" r="2.5" opacity="0.85"/>
+      <circle cx="717" cy="13" r="3.2" opacity="0.76"/>
+      <circle cx="720" cy="36" r="2.3" opacity="0.95"/>
+      <circle cx="739" cy="53" r="4.4" opacity="0.58"/>
+      <circle cx="620" cy="100" r="3.4" opacity="0.75"/>
+      <circle cx="681" cy="47" r="3.8" opacity="0.67"/>
+      <circle cx="704" cy="50" r="3.8" opacity="1.00"/>
+      <circle cx="754" cy="31" r="2.5" opacity="0.66"/>
+      <circle cx="743" cy="23" r="3.5" opacity="0.61"/>
+      <circle cx="606" cy="34" r="3.5" opacity="0.99"/>
+      <circle cx="660" cy="33" r="2.6" opacity="0.70"/>
+      <circle cx="694" cy="44" r="3.0" opacity="0.97"/>
+      <circle cx="662" cy="87" r="3.5" opacity="0.55"/>
+      <circle cx="650" cy="100" r="3.4" opacity="0.51"/>
+      <circle cx="700" cy="85" r="3.5" opacity="0.57"/>
+      <circle cx="674" cy="89" r="3.7" opacity="0.82"/>
+      <circle cx="590" cy="68" r="3.7" opacity="0.72"/>
+      <circle cx="691" cy="33" r="3.2" opacity="0.85"/>
+      <circle cx="615" cy="45" r="2.9" opacity="0.75"/>
+      <circle cx="586" cy="90" r="4.0" opacity="0.66"/>
+      <circle cx="649" cy="35" r="2.1" opacity="0.49"/>
+      <circle cx="682" cy="73" r="2.1" opacity="0.99"/>
+      <circle cx="604" cy="99" r="4.4" opacity="0.54"/>
+      <circle cx="642" cy="13" r="2.7" opacity="0.79"/>
+      <circle cx="731" cy="41" r="4.3" opacity="0.94"/>
+      <circle cx="597" cy="57" r="2.1" opacity="1.00"/>
+      <circle cx="654" cy="13" r="3.9" opacity="0.86"/>
+      <circle cx="687" cy="85" r="2.7" opacity="0.80"/>
+      <circle cx="663" cy="52" r="13" fill="none" stroke="#5be6c7" opacity=".65"/><circle cx="663" cy="52" r="5" fill="#fff"/>
+    </g>
+    <g fill="#8bbaff">
+      <circle cx="784" cy="168" r="4.5" opacity="0.88"/>
+      <circle cx="863" cy="195" r="3.1" opacity="0.59"/>
+      <circle cx="872" cy="124" r="4.4" opacity="0.99"/>
+      <circle cx="868" cy="182" r="4.1" opacity="0.50"/>
+      <circle cx="885" cy="161" r="3.0" opacity="0.73"/>
+      <circle cx="800" cy="157" r="3.1" opacity="0.98"/>
+      <circle cx="823" cy="135" r="4.4" opacity="0.65"/>
+      <circle cx="764" cy="171" r="4.0" opacity="0.86"/>
+      <circle cx="894" cy="179" r="3.7" opacity="0.81"/>
+      <circle cx="803" cy="191" r="3.5" opacity="0.83"/>
+      <circle cx="750" cy="186" r="3.8" opacity="0.69"/>
+      <circle cx="922" cy="132" r="2.4" opacity="0.84"/>
+      <circle cx="820" cy="160" r="4.0" opacity="0.97"/>
+      <circle cx="902" cy="141" r="3.4" opacity="0.76"/>
+      <circle cx="835" cy="133" r="3.4" opacity="0.70"/>
+      <circle cx="924" cy="154" r="2.2" opacity="0.87"/>
+      <circle cx="849" cy="140" r="2.3" opacity="0.94"/>
+      <circle cx="850" cy="126" r="2.9" opacity="0.53"/>
+      <circle cx="759" cy="196" r="2.2" opacity="0.86"/>
+      <circle cx="860" cy="146" r="3.5" opacity="0.50"/>
+      <circle cx="873" cy="137" r="2.3" opacity="0.92"/>
+      <circle cx="813" cy="151" r="3.8" opacity="0.98"/>
+      <circle cx="792" cy="188" r="2.6" opacity="0.62"/>
+      <circle cx="833" cy="186" r="2.8" opacity="0.86"/>
+      <circle cx="882" cy="144" r="2.2" opacity="0.50"/>
+      <circle cx="801" cy="174" r="3.4" opacity="0.94"/>
+      <circle cx="760" cy="158" r="4.2" opacity="0.55"/>
+      <circle cx="816" cy="202" r="2.5" opacity="0.79"/>
+      <circle cx="848" cy="195" r="3.1" opacity="0.67"/>
+      <circle cx="897" cy="168" r="4.1" opacity="0.72"/>
+      <circle cx="905" cy="181" r="2.6" opacity="0.97"/>
+      <circle cx="899" cy="129" r="3.8" opacity="0.72"/>
+      <circle cx="827" cy="147" r="3.1" opacity="0.76"/>
+      <circle cx="833" cy="197" r="2.1" opacity="0.95"/>
+      <circle cx="876" cy="170" r="3.5" opacity="0.60"/>
+      <circle cx="840" cy="147" r="3.4" opacity="0.83"/>
+      <circle cx="772" cy="190" r="2.9" opacity="0.78"/>
+      <circle cx="815" cy="185" r="3.5" opacity="0.59"/>
+      <circle cx="857" cy="175" r="2.3" opacity="0.53"/>
+      <circle cx="916" cy="143" r="2.6" opacity="0.48"/>
+      <circle cx="753" cy="175" r="4.1" opacity="0.82"/>
+      <circle cx="925" cy="170" r="3.8" opacity="0.52"/>
+      <circle cx="908" cy="166" r="4.6" opacity="0.57"/>
+      <circle cx="865" cy="161" r="2.2" opacity="0.60"/>
+      <circle cx="803" cy="139" r="4.4" opacity="0.84"/>
+      <circle cx="861" cy="133" r="2.3" opacity="0.99"/>
+      <circle cx="840" cy="166" r="13" fill="none" stroke="#8bbaff" opacity=".65"/><circle cx="840" cy="166" r="5" fill="#fff"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="43" y="42" width="48" height="5" rx="2.5" fill="#5be6c7"/>
+      <text x="40" y="115" font-size="60" font-weight="700" letter-spacing="-2" fill="#f5f9ff">Nazmul Hossain</text>
+      <text x="43" y="162" font-size="23" fill="#d0e0f4">Software Development <tspan fill="#5be6c7"> / </tspan> Machine Learning</text>
+    </g>
+  </g>
+</svg>
