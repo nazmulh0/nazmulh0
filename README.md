@@ -1,6 +1,6 @@
 # Nazmul Hossain
 
-[LinkedIn](https://linkedin.com/in/nazmulh24) · [Email](mailto:snazmulhossains24@gmail.com) · [AI & ML notebooks](https://github.com/nazmulh0/ai-ml-bootcamp-assignments)
+[LinkedIn](https://linkedin.com/in/nazmulh24) · [Email](mailto:mail.nazmulh24@gmail.com) · [AI & ML notebooks](https://github.com/nazmulh0/ai-ml-bootcamp-assignments)
 
 ## About me
 
